@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cyber Detective is an interactive cybersecurity mini-game website including phishing detection, password strength testing, and cipher decoding.">
+  <title>Cipher Case | Cyber Detective</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="img/CYBD.png">
+
+</head>
+
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Cyber Detective</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="phishing.html">Phishing Case</a></li>
+        <li><a href="password.html">Password Case</a></li>
+        <li><a class="active" href="cipher.html">Cipher Case</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page">
+    <header class="hero">
+      <h1>Cipher Decryption Lab</h1>
+      <p>Decrypt intercepted messages by selecting the correct Caesar shift key.</p>
+    </header>
+
+   <section class="card cipher-card fade-in">
+  <div class="cipher-top">
+    <h2>Case <span id="caseNumber">1</span> of <span id="totalCases">3</span></h2>
+    <p id="score" class="cipher-score">Score: 0 / 3</p>
+  </div>
+
+  <div class="cipher-grid">
+    <div class="cipher-box">
+      <h3>Encrypted Message</h3>
+      <p id="encrypted" class="cipher-text"></p>
+    </div>
+
+    <div class="cipher-box">
+      <h3>Preview Output</h3>
+      <p id="output" class="cipher-output"></p>
+      <p class="sub" style="margin:10px 0 0; opacity:.8;">
+        Use the slider to preview. Then submit the exact decrypted message below.
+      </p>
+    </div>
+  </div>
+
+  <div class="cipher-controls">
+    <div class="shift-row">
+      <h3>Shift Key</h3>
+      <!-- hide the actual value to make it harder -->
+      <span class="shift-badge" id="shiftValue">??</span>
+    </div>
+
+    <input type="range" min="0" max="25" value="0" id="shiftSlider" aria-label="Shift slider">
+
+    <div class="cipher-submit">
+      <label for="answerInput" style="display:block; margin:10px 0 6px; font-weight:700;">
+        Submit Decrypted Message
+      </label>
+      <input id="answerInput" class="cipher-input" type="text"
+             placeholder="Type the full decrypted message here..." autocomplete="off" />
+      <p class="sub" style="margin:8px 0 0; opacity:.75;">
+        Tip: spacing must match, but capitalization is ignored.
+      </p>
+    </div>
+
+    <p id="resultMessage" class="cipher-feedback neutral">Decrypt the message and submit your answer.</p>
+
+    <div class="cipher-actions">
+      <button id="checkBtn" class="btn-primary" type="button">Submit Answer</button>
+      <button id="nextBtn" class="btn-primary" type="button" disabled>Next Case</button>
+      <button id="resetBtn" class="btn-secondary" type="button">Reset</button>
+    </div>
+
+    <div class="cipher-nav">
+      <a href="phishing.html" class="btn-nav">Try Phishing Detection</a>
+      <a href="password.html" class="btn-nav">Try Password Case</a>
+      <a href="index.html" class="btn-nav">Return to HQ</a>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="footer">
+  <div class="footer-content">
+    <p>© <span id="year"></span> Cyber Detective</p>
+
+    <div class="footer-links">
+      <a href="about.html">About</a>
+      <a href="index.html">Home</a>
+    </div>
+
+    <p>Developed by <span class="author">Saw Zwel Myat Tow</span></p>
+  </div>
+</footer>
+  <script src="js/main.js"></script>
+  <script src="js/cipher.js"></script>
+</body>
+</html>
