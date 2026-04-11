@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 
@@ -375,4 +376,376 @@
     <script src="js/phishing.js"></script>
 </body>
 
+=======
+<!-- phishing.html (FULL FILE) — Submit Case version (NO Report feature) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Cyber Detective is an interactive cybersecurity mini-game website including phishing detection, password strength testing, and cipher decoding.">
+    <title>Phishing Case | Cyber Detective</title>
+    <link rel="icon" type="image/png" href="img/CYBD.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="brand" href="index.html">Cyber Detective</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="phishing.html">Phishing Case</a></li>
+                <li><a href="password.html">Password Case</a></li>
+                <li><a href="cipher.html">Cipher Case</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page">
+
+        <header class="hero">
+            <h1>Phishing Investigation</h1>
+            <p>You received a suspicious email. Find all the red flags.</p>
+        </header>
+
+        <!-- STORY -->
+        <section class="card">
+            <h2>Case Brief</h2>
+            <p>
+                A student reported a strange email claiming to be from the university IT department.
+                Your job as a cyber detective is to examine the email and identify phishing indicators.
+            </p>
+        </section>
+
+        <!-- EMAILS (3) -->
+        <section class="emails-wrap" aria-label="Suspicious email messages">
+
+            <!-- Email 1 -->
+            <section class="email-box email active" data-email="1" aria-label="Suspicious email message 1">
+                <div class="email-top">
+                    <h2 class="email-title">Email 1 / 3</h2>
+                    <p class="email-sub">Goal: Find all red flags in this email.</p>
+                </div>
+
+                <div class="email-header">
+                    <p><strong>From:</strong>
+                        <button type="button" class="clue" data-email="1" data-correct="true"
+                            data-why="Sender domain looks unofficial. Real university emails usually use @university.edu.">
+                            support@university-security.com
+                        </button>
+                    </p>
+
+                    <p><strong>Reply-To:</strong>
+                        <button type="button" class="clue" data-email="1" data-correct="true"
+                            data-why="Reply-To is different from the sender. Attackers often redirect replies to another address.">
+                            helpdesk.verify@outlook.com
+                        </button>
+                    </p>
+
+                    <p><strong>To:</strong>
+                        <button type="button" class="clue" data-email="1" data-correct="false"
+                            data-why="This looks normal for a student address.">
+                            student@university.edu
+                        </button>
+                    </p>
+
+                    <p><strong>Date:</strong>
+                        <button type="button" class="clue" data-email="1" data-correct="false"
+                            data-why="Date alone is not a phishing indicator.">
+                            Tue, 24 Feb 2026 09:12
+                        </button>
+                    </p>
+
+                    <p><strong>Subject:</strong>
+                        <button type="button" class="clue" data-email="1" data-correct="false"
+                            data-why="Urgent subject is suspicious, but it’s not proof by itself. You need stronger indicators.">
+                            URGENT: Account Suspension Notice
+                        </button>
+                    </p>
+                </div>
+
+                <div class="email-body">
+                    <p>Dear Student,</p>
+
+                    <p>
+                        Your university account has been compromised. You must verify immediately or your account will
+                        be
+                        permanently disabled within 24 hours.
+                    </p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="1" data-correct="false"
+                            data-why="Threats and urgency are suspicious, but still not a definitive technical indicator by itself.">
+                            Disabled within 24 hours
+                        </button>
+                    </p>
+
+                    <p>Please confirm your identity using the secure portal:</p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="1" data-correct="true"
+                            data-why="The link domain is not an official university domain and uses a free hosting domain.">
+                            http://university-verify-login.freehost.ru
+                        </button>
+                    </p>
+
+                    <p>If the portal does not open, use this backup link:</p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="1" data-correct="true"
+                            data-why="URL shorteners can hide the real destination. Legit IT messages usually show clear official URLs.">
+                            https://bit.ly/university-verify
+                        </button>
+                    </p>
+
+                    <p>Ticket ID:
+                        <button type="button" class="clue" data-email="1" data-correct="false"
+                            data-why="Ticket IDs can be fake, but by itself it’s not a reliable indicator.">
+                            #IT-49201
+                        </button>
+                    </p>
+
+                    <p>Failure to verify will result in loss of access to files and learning materials.</p>
+
+                    <p>IT Support Team</p>
+
+                    <p>Attachment:
+                        <button type="button" class="clue" data-email="1" data-correct="true"
+                            data-why="A .zip attachment is risky. IT usually doesn’t ask you to open zip files to verify accounts.">
+                            AccountVerification.zip
+                        </button>
+                    </p>
+
+                    <p>Footer note:
+                        <button type="button" class="clue" data-email="1" data-correct="true"
+                            data-why="Generic signature (no department phone, no official footer) is a red flag for fake support emails.">
+                            Sent from University Security Center
+                        </button>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Email 2 -->
+            <section class="email-box email" data-email="2" aria-label="Suspicious email message 2">
+                <div class="email-top">
+                    <h2 class="email-title">Email 2 / 3</h2>
+                    <p class="email-sub">Goal: Find all red flags in this email.</p>
+                </div>
+
+                <div class="email-header">
+                    <p><strong>From:</strong>
+                        <button type="button" class="clue" data-email="2" data-correct="true"
+                            data-why="Looks like a real company name, but the domain is slightly misspelled (typosquatting).">
+                            billing@paypaI.com
+                        </button>
+                    </p>
+
+                    <p><strong>Reply-To:</strong>
+                        <button type="button" class="clue" data-email="2" data-correct="true"
+                            data-why="Reply-To goes to a random free email provider, not the real company domain.">
+                            refunds-team@proton.me
+                        </button>
+                    </p>
+
+                    <p><strong>Subject:</strong>
+                        <button type="button" class="clue" data-email="2" data-correct="false"
+                            data-why="Refund subjects can be normal. Look for technical indicators inside.">
+                            Refund Pending: Action Required
+                        </button>
+                    </p>
+                </div>
+
+                <div class="email-body">
+                    <p>Hello,</p>
+
+                    <p>
+                        We noticed a refund request for <strong>$249.99</strong>. If you did not authorize this, cancel
+                        it immediately.
+                    </p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="2" data-correct="true"
+                            data-why="Creates panic and pushes you to act fast without verifying through official channels.">
+                            cancel it immediately
+                        </button>
+                    </p>
+
+                    <p>Confirm your identity here:</p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="2" data-correct="true"
+                            data-why="The link does not go to the official company domain and uses a strange subdomain path.">
+                            https://secure-refund.paypaI.com-login.verify-session.net
+                        </button>
+                    </p>
+
+                    <p>If you cannot access, use this attachment to confirm:</p>
+
+                    <p>Attachment:
+                        <button type="button" class="clue" data-email="2" data-correct="true"
+                            data-why="Unexpected invoice/HTML attachments are common malware/phishing delivery methods.">
+                            RefundForm.html
+                        </button>
+                    </p>
+
+                    <p>Thank you,<br>Billing Team</p>
+
+                    <p>Footer note:
+                        <button type="button" class="clue" data-email="2" data-correct="true"
+                            data-why="No official address/phone/branding footer. Very generic signature.">
+                            This message was sent automatically. Do not reply.
+                        </button>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Email 3 -->
+            <section class="email-box email" data-email="3" aria-label="Suspicious email message 3">
+                <div class="email-top">
+                    <h2 class="email-title">Email 3 / 3</h2>
+                    <p class="email-sub">Goal: Find all red flags in this email.</p>
+                </div>
+
+                <div class="email-header">
+                    <p><strong>From:</strong>
+                        <button type="button" class="clue" data-email="3" data-correct="true"
+                            data-why="This looks like internal HR, but the domain is not the official organization domain.">
+                            hr-team@company-hrportal.com
+                        </button>
+                    </p>
+
+                    <p><strong>To:</strong>
+                        <button type="button" class="clue" data-email="3" data-correct="false" data-why="Looks normal.">
+                            staff@company.com
+                        </button>
+                    </p>
+
+                    <p><strong>Subject:</strong>
+                        <button type="button" class="clue" data-email="3" data-correct="false"
+                            data-why="Salary topics are common bait. Check links and requests.">
+                            Updated Payroll Document (Please Review)
+                        </button>
+                    </p>
+                </div>
+
+                <div class="email-body">
+                    <p>Hi Team,</p>
+
+                    <p>Your payroll document has been updated. Please review and confirm within today.</p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="3" data-correct="true"
+                            data-why="Pressure/urgency without proper HR process is suspicious.">
+                            confirm within today
+                        </button>
+                    </p>
+
+                    <p>Open the document:</p>
+
+                    <p>
+                        <button type="button" class="clue" data-email="3" data-correct="true"
+                            data-why="A Google Drive lookalike link can be used to steal logins. Check the real domain.">
+                            https://drive-files-payroll.com/share/Payroll_2026
+                        </button>
+                    </p>
+
+                    <p>Or download the attached file:</p>
+
+                    <p>Attachment:
+                        <button type="button" class="clue" data-email="3" data-correct="true"
+                            data-why="Unexpected macro-enabled files (.docm) can run malicious code.">
+                            Payroll_Update.docm
+                        </button>
+                    </p>
+
+                    <p>Regards,<br>HR Department</p>
+
+                    <p>Footer note:
+                        <button type="button" class="clue" data-email="3" data-correct="true"
+                            data-why="No HR contact info, no office address, no internal ticket reference. Generic footer.">
+                            Confidential — for internal use only
+                        </button>
+                    </p>
+                </div>
+            </section>
+
+        </section>
+
+        <!-- Email navigation -->
+        <div class="email-nav">
+            <button type="button" class="btn-secondary" id="prevEmailBtn">◀ Prev Email</button>
+            <p class="email-nav-text" id="emailNavText">Email 1 of 3</p>
+            <button type="button" class="btn-secondary" id="nextEmailBtn">Next Email ▶</button>
+        </div>
+
+        <!-- RESULT -->
+        <section class="card result-box" aria-live="polite">
+            <h2>Investigation Result</h2>
+
+            <p id="score">Clues found: 0 / 0 • Wrong clicks: 0</p>
+
+            <p id="feedback" class="feedback neutral">
+                Click suspicious parts of the email to investigate.
+            </p>
+
+            <div class="actions">
+                <!-- Row 1 -->
+                <div class="action-row">
+                    <button type="button" id="resetBtn" class="btn-secondary">Reset Investigation</button>
+                    <button type="button" id="submitBtn" class="btn-nav" disabled>Submit Case</button>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="action-row">
+                    <a href="password.html" class="btn-nav">Try Password Case</a>
+                    <a href="cipher.html" class="btn-nav">Try Cipher Case</a>
+                    <a href="index.html" class="btn-nav">Return to HQ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL SUMMARY (hidden until Submit Case) -->
+        <section class="card summary-box" id="summaryBox" hidden aria-live="polite">
+            <h2>✅ Investigation Complete</h2>
+
+            <p id="summaryText" class="feedback good">Great work, Detective!</p>
+
+            <div class="summary-stats">
+                <p><strong>Total indicators found:</strong> <span id="sumCorrect">0</span></p>
+                <p><strong>Total indicators:</strong> <span id="sumTotal">0</span></p>
+                <p><strong>Wrong clicks:</strong> <span id="sumWrong">0</span></p>
+                <p><strong>Rank:</strong> <span id="sumRank">—</span></p>
+            </div>
+
+            <div class="action2">
+                <button type="button" class="btn-secondary" id="playAgainBtn">Play Again</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© <span id="year"></span> Cyber Detective</p>
+
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="index.html">Home</a>
+            </div>
+
+            <p>Developed by <span class="author">Saw Zwel Myat Tow</span></p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+
+    <script src="js/phishing.js"></script>
+</body>
+
+>>>>>>> 57f9a92daf33eea8abeec393998b63c1cbece7a7
 </html>
